@@ -96,7 +96,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const userNotes = document.getElementById('form-message').value.trim();
             
             // Format WhatsApp Message
-            let waMessage = `Hola Gestoría Cass,\n`;
+            let waMessage = `Hola Compra Armas México,\n`;
             waMessage += `Deseo iniciar un trámite de asesoría legal. Adjunto mis datos de pre-registro:\n\n`;
             waMessage += `• Nombre Completo: ${name}\n`;
             waMessage += `• Correo Electrónico: ${email}\n`;
@@ -116,8 +116,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const encodedMessage = encodeURIComponent(waMessage);
             
             // Replace with target phone number (institution)
-            // Example: +52 1 55 1234 5678 (Mexican number format)
-            const targetPhone = "5215500000000"; 
+            const targetPhone = "524428484541"; 
             const whatsAppUrl = `https://wa.me/${targetPhone}?text=${encodedMessage}`;
             
             // Visual feedback - temporary status
